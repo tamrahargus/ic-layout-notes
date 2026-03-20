@@ -50,4 +50,4 @@ Takes a real-world signal (voltage) and turns it into numbers.
 
 ### 📉 DAC (Digital-to-Analog Converter)
 Does the opposite of an ADC—turns numbers into a voltage.  
-> Lets digital systems control analog output.
+> Allows digital systems to control analog output.

@@ -9,7 +9,7 @@ A structured reference and study guide based on real-world IC layout experience 
 ### 🔌 Analog Layout
 - [Analog Layout Interview Questions](./analog_layout_interview_questions.md) – Common questions and prep topics for layout interviews
 - [Analog Block Glossary](./analog_block_glossary.md) – Simple descriptions of common analog building blocks
-- Common centroid and interdigitated techniques
+- Common-centroid and interdigitated techniques
 - Matching and symmetry considerations
 - Guard rings, substrate contacts, and isolation
 - ESD & latch-up protection strategies
@@ -18,15 +18,15 @@ A structured reference and study guide based on real-world IC layout experience 
 ### Memory Layout (SRAM)
 - Bitcell placement and hierarchy
 - Peripheral logic vs. memory core considerations
-- Read/write assist circuits layout tips
+- Layout tips for read/write-assist circuits
 - Margin-sensitive routing (low skew, low IR drop)
 - Custom vs. compiler-generated layout integration
 
 ### SoC Layout
-- Integration of hard IP (PLLs, LDOs, ADC/DAC, etc.)
+- Integration of hard IP (PLLs, LDOs, ADCs/DACs, etc.)
 - Power grid planning, straps, and IR drop zones
 - Clock tree and reset distribution best practices
-- IO ring planning and padframe alignment
+- I/O ring planning and pad-frame alignment
 - Block-level vs. top-level LVS and DRC strategies
 
 ### General Layout Principles

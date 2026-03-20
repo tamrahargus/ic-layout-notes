@@ -1,6 +1,6 @@
 # 🎤 Common Interview Questions for Analog Layout
 
-A running list of technical and situational questions commonly asked in analog/mixed-signal layout interviews.
+A running list of technical and situational questions commonly asked during analog/mixed-signal layout interviews.
 
 ---
 

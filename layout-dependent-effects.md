@@ -42,7 +42,7 @@ LDE can degrade speed, break matching, or shift threshold voltages enough to cau
 
 ## LDE Sensitivity by Node Type
 
-Different layout-dependent effects become more or less significant depending on the transistor architecture—Planar CMOS, FinFET, or GAA (Gate-All-Around). This table summarizes how the impact of each effect scales and why it matters at advanced nodes.
+Different layout-dependent effects vary in significance depending on the transistor architecture—Planar CMOS, FinFET, or GAA (Gate-All-Around). The table below summarizes how the impact of each effect scales and why it matters at advanced nodes.
 
 ![LDE Sensitivity by Node Type](./lde_sensitivity_by_node_type_colored.png)
 
